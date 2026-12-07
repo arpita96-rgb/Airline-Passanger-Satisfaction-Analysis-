@@ -19,6 +19,7 @@ The analysis uses statistical techniques and data visualizations to generate mea
 ## 🛠️ Tools & Technologies
 
 - Python
+- Excel
 - Jupyter Notebook
 - NumPy
 - Pandas
