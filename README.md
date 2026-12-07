@@ -100,6 +100,6 @@ The findings can help airlines improve operational efficiency, enhance service q
 
 Aspiring Data Analyst
 
-**Technical Skills:** Python | NumPy | Pandas | Matplotlib | Seaborn | Exploratory Data Analysis
+**Technical Skills:**Excel | Python | NumPy | Pandas | Matplotlib | Seaborn | Exploratory Data Analysis
 
 **Project Type:** Data Analytics | Exploratory Data Analysis
